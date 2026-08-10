@@ -36,3 +36,5 @@ Los cambios en `docs/` y `README.md` se sincronizan a Confluence al mergear el P
 > Validación enlaces changelog JIRA-AI-1009: links dinamicos al PR en GitHub y al ticket en Jira.
 
 > Validación browse key JIRA-AI-1009: enlace Jira debe apuntar a AI-1009.
+
+> Revalidacion post-deploy: link Jira debe resolver a browse/AI-1009.
