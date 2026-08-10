@@ -32,3 +32,5 @@ Estas opciones no son variables de entorno del MF; las define el shell que carga
 Los cambios en `docs/` y `README.md` se sincronizan a Confluence al mergear el PR en la rama principal del repositorio.
 
 > Validación changelog JIRA-AI-1009: metadatos PR, usuario y ticket Jira en Confluence.
+
+> Validación enlaces changelog JIRA-AI-1009: links dinamicos al PR en GitHub y al ticket en Jira.
