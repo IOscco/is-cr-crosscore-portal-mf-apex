@@ -30,3 +30,5 @@ Estas opciones no son variables de entorno del MF; las define el shell que carga
 - En CI/CD, el workflow escribe `secrets.BUILD_SECRET` en `.env` antes de `npm run build`; debe incluir al menos `VITE_API_BASE_URL` y `VITE_APP_CODE` para el ambiente destino.
 
 Los cambios en `docs/` y `README.md` se sincronizan a Confluence al mergear el PR en la rama principal del repositorio.
+
+> Prueba changelog (JIRA-AI-970): validación de metadatos PR en Confluence.
