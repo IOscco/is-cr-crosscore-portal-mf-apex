@@ -40,3 +40,5 @@ Los cambios en `docs/` y `README.md` se sincronizan a Confluence al mergear el P
 > Revalidacion post-deploy: link Jira debe resolver a browse/AI-1009.
 
 > Validacion resumen LLM JIRA-AI-1009: changelog debe mostrar resumen generado por IA (no mensaje generico).
+
+> Reintento post-fix prompt 1d70dae3: validar resumen IA en changelog Confluence.
